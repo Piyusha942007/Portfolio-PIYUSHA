@@ -266,7 +266,7 @@ const PrismaHero = () => {
               className="font-medium leading-[0.85] tracking-[-0.07em] text-[22vw] sm:text-[20vw] md:text-[18vw] lg:text-[16vw] xl:text-[15vw] 2xl:text-[15vw] select-none"
               style={{ color: "#E1E0CC" }}
             >
-              <WordsPullUp text="Piyusha" showAsterisk />
+              <WordsPullUp text="Piyusha" />
             </h1>
           </div>
 
