@@ -1,0 +1,195 @@
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&f[]=cabinet-grotesk@100,200,300,400,500,700,800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+/* ----------------------------------------------------
+   Tailwind CSS v4 Prisma Golden Hour Theme
+   ---------------------------------------------------- */
+@theme {
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+  --font-clash: 'Clash Display', sans-serif;
+  --font-cabinet: 'Cabinet Grotesk', sans-serif;
+
+  /* Golden Hour Luxury Palette */
+  --color-luxury-ivory: #FAF7F2;      /* Cream background 1 */
+  --color-luxury-cream: #FFFDF9;      /* Cream background 2 */
+  --color-luxury-sand: #F8F4EE;       /* Clean sand tone */
+  --color-luxury-charcoal: #1C1917;   /* Solid warm stone-900 for text */
+  --color-luxury-beige: #E1E0CC;      /* Prisma primary light beige */
+  --color-luxury-gold: #D4AF37;       /* Soft luxury gold */
+  --color-luxury-rose: #E5A8A6;       /* Soft rose gold */
+  --color-luxury-lavender: #8B5CF6;   /* Strategic intelligence lavender */
+  --color-luxury-muted: #78716C;      /* Warm stone-500 */
+}
+
+/* ----------------------------------------------------
+   Base Styling & Resets
+   ---------------------------------------------------- */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #FAF7F2; /* Luxury Ivory */
+  color: #1C1917; /* Luxury Charcoal */
+  overflow-x: hidden;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: auto; /* Handled smoothly by Lenis */
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ----------------------------------------------------
+   High-Fidelity Pure SVG Noise Texture Overlay
+   ---------------------------------------------------- */
+.noise-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+/* ----------------------------------------------------
+   Luxury Ambient Radial Gradients (Sunset Glows)
+   ---------------------------------------------------- */
+.ambient-glow-lavender {
+  position: absolute;
+  width: 60vw;
+  height: 60vw;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.03) 0%, rgba(139, 92, 246, 0) 70%);
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ambient-glow-gold {
+  position: absolute;
+  width: 50vw;
+  height: 50vw;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.05) 0%, rgba(212, 175, 55, 0) 70%);
+  filter: blur(90px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ambient-glow-rose {
+  position: absolute;
+  width: 45vw;
+  height: 45vw;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(229, 168, 166, 0.04) 0%, rgba(229, 168, 166, 0) 75%);
+  filter: blur(70px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ----------------------------------------------------
+   Editorial Glassmorphism
+   ---------------------------------------------------- */
+.editorial-glass {
+  background: rgba(250, 247, 242, 0.65);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(28, 25, 23, 0.05);
+}
+
+.editorial-glass-nav {
+  background: rgba(250, 247, 242, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(28, 25, 23, 0.04);
+}
+
+.editorial-card {
+  background: linear-gradient(135deg, rgba(255, 253, 249, 0.85) 0%, rgba(248, 244, 238, 0.5) 100%);
+  border: 1px solid rgba(28, 25, 23, 0.04);
+  box-shadow: 0 12px 40px 0 rgba(28, 25, 23, 0.02);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.editorial-card:hover {
+  border-color: rgba(212, 175, 55, 0.2);
+  box-shadow: 0 16px 48px 0 rgba(212, 175, 55, 0.04);
+  transform: translateY(-2px);
+}
+
+/* ----------------------------------------------------
+   Timeline Glowing Line Track
+   ---------------------------------------------------- */
+.timeline-track-glow {
+  background: linear-gradient(180deg, 
+    rgba(212, 175, 55, 0.25) 0%, 
+    rgba(139, 92, 246, 0.5) 50%, 
+    rgba(229, 168, 166, 0.25) 100%
+  );
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
+
+/* ----------------------------------------------------
+   Scrollbar
+   ---------------------------------------------------- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E1E0CC;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.4);
+}
+
+/* ----------------------------------------------------
+   Typography & Transitions
+   ---------------------------------------------------- */
+.text-gradient-editorial {
+  background: linear-gradient(135deg, #1C1917 20%, #44403C 60%, #78716C 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Lenis Specific CSS */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overflow: clip;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* ----------------------------------------------------
+   Journey Chapter Illustrations
+   ---------------------------------------------------- */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}

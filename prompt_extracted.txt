@@ -1,0 +1,199 @@
+<USER_REQUEST>
+# CREATE SECTION 3 — THE AI ENGINEERING LAB
+
+This section comes immediately after the Journey Track.
+
+The Journey section answers:
+
+"Who am I?"
+
+This section answers:
+
+"What can I build?"
+
+The goal is NOT to showcase technologies.
+
+The goal is to showcase systems thinking.
+
+Users should feel:
+
+"This person understands how modern software and AI systems work together."
+
+Avoid creating a traditional Skills section.
+
+Avoid progress bars.
+
+Avoid percentage meters.
+
+Avoid technology logos floating in space.
+
+Avoid resume-style layouts.
+
+This should feel like entering my digital brain.
+
+━━━━━━━━━━━━━━━━━━━━━━━
+SECTION CONCEPT
+━━━━━━━━━━━━━━━━━━━━━━━
+
+Create a futuristic AI laboratory.
+
+A visual representation of how I think, build, and connect technologies.
+
+The section should feel like:
+
+* An intelligent operating system
+* A futuristic command center
+* An AI ecosystem
+* A digital brain
+
+Visual references:
+
+* Iron Man holographic interfaces
+* Arc Browser design language
+* Linear website
+* Stripe Sessions
+* Apple Vision Pro presentations
+
+The aesthetic should remain consistent with the portfolio:
+
+* Warm cream backgrounds
+* Gold accents
+* Soft violet highlights
+* Glassmorphism
+* Premium typography
+
+No dark hacker theme.
+
+No neon cyberpunk overload.
+
+Maintain elegance.
+
+━━━━━━━━━━━━━━━━━━━━━━━
+SECTION LAYOUT
+━━━━━━━━━━━━━━━━━━━━━━━
+
+Create a large central intelligence core.
+
+This acts as the visual center.
+
+Label:
+
+PIYUSHA
+
+or
+
+BUILDER CORE
+
+or
+
+DIGITAL MIND
+
+The core should glow subtly.
+
+Not aggressively.
+
+Around the core are interconnected systems.
+
+As the user scrolls:
+
+Connections draw themselves.
+
+Nodes activate.
+
+Data flows between systems.
+
+The experience should feel alive.
+
+━━━━━━━━━━━━━
+<truncated 3274 bytes>
+combine concepts similar to:
+
+* Network Graph
+* Spotlight Cards
+* Hover Glow Cards
+* Glass Cards
+* Dock Components
+* Animated Connection Lines
+* Particle Backgrounds
+
+Do not simply place cards in a grid.
+
+Create a connected ecosystem.
+
+━━━━━━━━━━━━━━━━━━━━━━━
+INTERACTIONS
+━━━━━━━━━━━━━━━━━━━━━━━
+
+When hovering a node:
+
+* Node expands
+* Glow intensifies
+* Connection lines brighten
+* Additional details appear
+
+When leaving hover:
+
+* Return smoothly
+
+No abrupt transitions.
+
+━━━━━━━━━━━━━━━━━━━━━━━
+MICRO ANIMATIONS
+━━━━━━━━━━━━━━━━━━━━━━━
+
+AI Node:
+
+Neural particles continuously move.
+
+RAG Node:
+
+Documents travel into a knowledge hub.
+
+MCP Node:
+
+Signals move between tools.
+
+Full Stack Node:
+
+API requests animate between frontend and backend.
+
+Product Node:
+
+Cards gently float and expand.
+
+━━━━━━━━━━━━━━━━━━━━━━━
+VISUAL GOAL
+━━━━━━━━━━━━━━━━━━━━━━━
+
+The user should leave this section thinking:
+
+"She doesn't just know technologies."
+
+"She understands systems."
+
+"She can build modern AI-powered products."
+
+This section should feel more like an interactive intelligence map than a skills section.
+
+━━━━━━━━━━━━━━━━━━━━━━━
+TRANSITION TO NEXT SECTION
+━━━━━━━━━━━━━━━━━━━━━━━
+
+As the final node activates, the system begins surfacing actual projects.
+
+The connections should visually lead into the Featured Projects section.
+
+This creates a narrative:
+
+Journey
+↓
+Capabilities
+↓
+Proof
+
+The Projects section should feel like the natural output of the AI Engineering Lab.
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-05-31T02:51:05+05:30.
+</ADDITIONAL_METADATA>
